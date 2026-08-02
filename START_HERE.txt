@@ -1,0 +1,28 @@
+NEW TELEGRAM QUIZ BOT — SIMPLE SETUP
+
+1. Unzip this package.
+2. Create a NEW GitHub repository.
+3. Upload all extracted files to that repository.
+   Important: Dockerfile must be visible on the main repository page.
+4. In Railway, create a NEW project and choose Deploy from GitHub repo.
+5. Select the new repository.
+6. Open Variables and add:
+
+   BOT_TOKEN = the private token from BotFather
+
+7. Wait until Railway shows Active.
+8. Open your bot in Telegram and send /start.
+
+QUIZ FORMAT
+
+? What is the capital of England?
+a) Paris
+b) London
+c) Rome
+d) Madrid
+answer: b
+
+The bot creates the Telegram quiz in the same chat.
+
+KEEP YOUR TOKEN PRIVATE
+Never put your real token inside a GitHub file or send it in a chat.

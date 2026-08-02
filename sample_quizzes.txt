@@ -1,0 +1,21 @@
+? What is the capital of England?
+a) Paris
+b) London
+c) Rome
+d) Madrid
+answer: b
+explanation: London is the capital of England.
+
+? Choose the synonym of "happy".
+a) Sad
+b) Angry
+c) Glad
+d) Tired
+javob: c
+
+? Which sentences are in the Present Simple?
+a) I go to school every day.
+b) She is reading now.
+c) They play football on Sundays.
+d) We went home yesterday.
+answer: a, c
